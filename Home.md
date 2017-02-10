@@ -1,7 +1,7 @@
 Welcome to the 3dGIS wiki!
 
 trees.html uses ESRI's ARCGIS JS 4.0 API to render 3D model of trees at City.
-It can be seen [here](http://mapping.chesterfield.mo.us/apps/AccidentViewer/trees.html)
+It can be seen [here](http://mapping.chesterfield.mo.us/apps/maptour/trees.html)
 Right mouse button can be used to 3D rotate in the map. [may require authentication to access]
 
 
